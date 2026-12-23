@@ -1,0 +1,35 @@
+[DesignatorManager]
+LogicalDesignator0=R32
+LogicalPartID0=1
+DocumentName0=06_Gate Driver U.SchDoc
+ChannelName0=U_06_Gate Driver U
+UniqueID0=\HLACBNPB\ZTFSJDOK\NICJUMXE\GNZMTHEI
+PhysicalDesignator0=R?
+PhysicalDesignatorLocked0=0
+LogicalDesignator1=R27
+LogicalPartID1=1
+DocumentName1=06_Gate Driver U.SchDoc
+ChannelName1=U_06_Gate Driver U
+UniqueID1=\HLACBNPB\ZTFSJDOK\NICJUMXE\SDHEJPCS
+PhysicalDesignator1=R?
+PhysicalDesignatorLocked1=0
+LogicalDesignator2=R30
+LogicalPartID2=1
+DocumentName2=06_Gate Driver U.SchDoc
+ChannelName2=U_06_Gate Driver U
+UniqueID2=\HLACBNPB\ZTFSJDOK\NICJUMXE\UBXSZNCQ
+PhysicalDesignator2=R?
+PhysicalDesignatorLocked2=0
+LogicalDesignator3=R28
+LogicalPartID3=1
+DocumentName3=06_Gate Driver U.SchDoc
+ChannelName3=U_06_Gate Driver U
+UniqueID3=\HLACBNPB\ZTFSJDOK\NICJUMXE\UCVYYHKV
+PhysicalDesignator3=R?
+PhysicalDesignatorLocked3=0
+
+[SheetNumberManager]
+SheetNumberOrder=Display Order
+SheetNumberMethod=Increasing
+
+
